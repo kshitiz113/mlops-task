@@ -1,0 +1,64 @@
+2026-04-03 13:49:47,805 | INFO | ===== JOB STARTED =====
+2026-04-03 13:49:47,807 | INFO | Config validated: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-03 13:49:47,840 | ERROR | ERROR: Missing required column: close
+2026-04-03 13:49:47,840 | INFO | ===== JOB FAILED =====
+2026-04-03 13:53:35,725 | INFO | ===== JOB STARTED =====
+2026-04-03 13:53:35,727 | INFO | Config validated: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-03 13:53:35,765 | INFO | Raw rows loaded: 10000
+2026-04-03 13:53:35,767 | INFO | Rolling mean computed
+2026-04-03 13:53:35,772 | INFO | Valid rows after processing: 9996
+2026-04-03 13:53:35,774 | INFO | Metrics computed: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.49909963985594236, 'latency_ms': 46, 'seed': 42, 'status': 'success'}
+2026-04-03 13:53:35,774 | INFO | ===== JOB SUCCESS =====
+2026-04-03 13:55:24,876 | INFO | ===== JOB STARTED =====
+2026-04-03 13:55:24,887 | INFO | Config validated: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-03 13:55:24,916 | INFO | Raw rows loaded: 10000
+2026-04-03 13:55:24,918 | INFO | Rolling mean computed
+2026-04-03 13:55:24,922 | INFO | Valid rows after processing: 9996
+2026-04-03 13:55:24,923 | INFO | Metrics computed: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.49909963985594236, 'latency_ms': 45, 'seed': 42, 'status': 'success'}
+2026-04-03 13:55:24,923 | INFO | ===== JOB SUCCESS =====
+2026-04-03 13:58:07,753 | INFO | ===== JOB STARTED =====
+2026-04-03 13:58:07,755 | INFO | Config validated: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-03 13:58:07,804 | INFO | Raw rows loaded: 10000
+2026-04-03 13:58:07,808 | INFO | Rolling mean computed
+2026-04-03 13:58:07,815 | INFO | Valid rows after processing: 9996
+2026-04-03 13:58:07,817 | INFO | Metrics computed: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.49909963985594236, 'latency_ms': 61, 'seed': 42, 'status': 'success'}
+2026-04-03 13:58:07,817 | INFO | ===== JOB SUCCESS =====
+2026-04-03 14:01:41,349 | INFO | ===== JOB STARTED =====
+2026-04-03 14:01:41,352 | INFO | Config validated: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-03 14:01:41,401 | INFO | Raw rows loaded: 10000
+2026-04-03 14:01:41,405 | INFO | Rolling mean computed
+2026-04-03 14:01:41,406 | INFO | Valid rows after processing: 10000
+2026-04-03 14:01:41,409 | INFO | Metrics computed: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 57, 'seed': 42, 'status': 'success'}
+2026-04-03 14:01:41,409 | INFO | ===== JOB SUCCESS =====
+2026-04-03 14:04:57,797 | INFO | ===== JOB STARTED =====
+2026-04-03 14:04:57,799 | INFO | Config validated: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-03 14:04:57,800 | ERROR | ERROR: Input file not found
+2026-04-03 14:04:57,801 | INFO | ===== JOB FAILED =====
+2026-04-03 14:05:05,731 | INFO | ===== JOB STARTED =====
+2026-04-03 14:05:05,732 | INFO | Config validated: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-03 14:05:05,766 | INFO | Raw rows loaded: 10000
+2026-04-03 14:05:05,767 | INFO | Rolling mean computed
+2026-04-03 14:05:05,768 | INFO | Valid rows after processing: 10000
+2026-04-03 14:05:05,770 | INFO | Metrics computed: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 37, 'seed': 42, 'status': 'success'}
+2026-04-03 14:05:05,770 | INFO | ===== JOB SUCCESS =====
+2026-04-03 14:08:56,915 | INFO | ===== JOB STARTED =====
+2026-04-03 14:08:56,918 | INFO | Config validated: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-03 14:08:56,950 | INFO | Raw rows loaded: 10000
+2026-04-03 14:08:56,952 | INFO | Rolling mean computed
+2026-04-03 14:08:56,955 | INFO | Valid rows after processing: 10000
+2026-04-03 14:08:56,958 | INFO | Metrics computed: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 40, 'seed': 42, 'status': 'success'}
+2026-04-03 14:08:56,958 | INFO | ===== JOB SUCCESS =====
+2026-04-03 14:12:28,065 | INFO | ===== JOB STARTED =====
+2026-04-03 14:12:28,067 | INFO | Config validated: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-03 14:12:28,098 | INFO | Raw rows loaded: 10000
+2026-04-03 14:12:28,100 | INFO | Rolling mean computed
+2026-04-03 14:12:28,101 | INFO | Valid rows after processing: 10000
+2026-04-03 14:12:28,102 | INFO | Metrics computed: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 35, 'seed': 42, 'status': 'success'}
+2026-04-03 14:12:28,102 | INFO | ===== JOB SUCCESS =====
+2026-04-03 14:12:56,927 | INFO | ===== JOB STARTED =====
+2026-04-03 14:12:56,929 | INFO | Config validated: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-03 14:12:56,965 | INFO | Raw rows loaded: 10000
+2026-04-03 14:12:56,967 | INFO | Rolling mean computed
+2026-04-03 14:12:56,968 | INFO | Valid rows after processing: 10000
+2026-04-03 14:12:56,970 | INFO | Metrics computed: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 40, 'seed': 42, 'status': 'success'}
+2026-04-03 14:12:56,970 | INFO | ===== JOB SUCCESS =====
